@@ -25,7 +25,6 @@ export default function CharactersList() {
 
 			setCharacters(results);
 
-			// console.log("Risposta", results);
 		}).catch(e => {
 			console.log("Errore", e.message)
 		});

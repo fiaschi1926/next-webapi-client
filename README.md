@@ -1,5 +1,9 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
 
+## Info Repository
+
+Ho preso la repository di rick e morty, ho implementato un nuovo state e creata una nuova pagina dedicata ai post.
+
 ## Getting Started
 
 First, run the development server:

@@ -16,7 +16,6 @@ export default function PostsList() {
 
       setPosts(results);
 
-      console.log("Risposta", results);
     }).catch(e => {
       console.log("Errore", e.message)
     });

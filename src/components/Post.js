@@ -14,7 +14,8 @@ export default function Post(props) {
 
 
   return <div className="card">
-    <h2 className="card-title">{title}</h2>
+    <h2 className="card-title">{title}
+    </h2>
     <p>body</p>
     <Link href={`/posts/${id}`} className="nav-link">Vai ai dettagli</Link>
     {/* <button onClick={e => router.push(newUrl)}>Vai ai dettagli</button> */}
